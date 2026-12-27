@@ -403,6 +403,13 @@ button{font:inherit;color:inherit;}
 .hub-card p{font-size:13.5px;line-height:1.65;color:var(--muted);}
 .hub-card .hub-more{margin-top:auto;padding-top:6px;color:var(--blue);font-size:13.5px;font-weight:800;display:inline-flex;align-items:center;gap:4px;}
 .hub-card .hub-more .ic{width:16px;height:16px;}
+@media (min-width:700px){
+  .hub-card-wide{grid-column:1 / -1;flex-direction:row;align-items:stretch;}
+  .hub-card-wide .hub-img{flex:0 0 40%;min-width:0;display:flex;align-items:center;}
+  .hub-card-wide .hub-img img{height:100%;aspect-ratio:auto;object-fit:contain;}
+  .hub-card-wide .hub-body{justify-content:center;padding:18px 20px;}
+  .hub-card-wide h2{font-size:19px;}
+}
 
 /* ---------- Footer ---------- */
 .site-footer{background:#0B1222;color:#CBD5E1;padding:32px 0 calc(26px + env(safe-area-inset-bottom));margin-top:34px;}
@@ -420,6 +427,7 @@ button{font:inherit;color:inherit;}
 .bbar a{flex:1 1 0;min-width:0;height:46px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap;letter-spacing:-.02em;}
 .bbar .b-call{background:var(--fill);color:var(--navy);}
 .bbar .b-kakao{background:var(--kakao);color:var(--kakao-ink);}
+.bbar .b-wa{background:var(--wa);color:var(--wa-ink);}
 .bbar .b-book{background:var(--blue);color:#fff;}
 @media (min-width:900px){
   .bbar{display:none;}
@@ -575,6 +583,7 @@ button{font:inherit;color:inherit;}
 <a class="rel-card" href="early-morning-airport-transfer.html"><img src="../carnival.jpg" alt="" width="86" height="58" loading="lazy" decoding="async"><span class="rel-body"><b>새벽·심야 인천공항 이동, 일반 택시 대신 콜밴 부르는 기준 (캐리어·인원별 비교)</b><span>새벽·심야 차량 선택 기준과 예약 팁</span></span></a>
 <a class="rel-card" href="vehicle-capacity-guide.html"><img src="../solati.jpg" alt="" width="86" height="58" loading="lazy" decoding="async"><span class="rel-body"><b>스타리아·카니발 7인 vs 쏠라티 15인승, 캐리어·골프백 얼마나 들어갈까?</b><span>실차 3종 비교와 인원·짐별 추천 차량</span></span></a>
 <a class="rel-card" href="incheon-airport-taxi-vs-callvan.html"><img src="../staria.jpg" alt="" width="86" height="58" loading="lazy" decoding="async"><span class="rel-body"><b>인천공항 택시 vs 콜밴, 5인 이상·짐 많은 가족은 뭐가 더 유리할까?</b><span>일반 택시 2대 vs 콜밴 1대 비교 · 5인 이상·짐 많은 가족</span></span></a>
+<a class="rel-card" href="incheon-airport-transfer-guide.html"><img src="../carnival.jpg" alt="" width="86" height="58" loading="lazy" decoding="async"><span class="rel-body"><b>Incheon Airport Transfer Guide — Private Van to Seoul &amp; Gimpo Airport (Fixed Price)</b><span>외국인을 위한 영문 가이드 · 고정 요금·예약 방법</span></span></a>
 </div>
   </div>
 </main>
