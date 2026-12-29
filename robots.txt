@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://daor214-ai.github.io/incheonairportvan/sitemap.xml
+Sitemap: https://incheonairportvan.com/sitemap.xml
