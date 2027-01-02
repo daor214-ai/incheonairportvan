@@ -540,7 +540,10 @@ img,svg{max-width:100%;}
 .review-avatar{width:34px;height:34px;border-radius:50%;background:var(--blue-soft);color:var(--blue-dark);font-weight:800;font-size:13px;display:grid;place-items:center;flex:0 0 auto;}
 .review-meta b{display:block;font-size:13.5px;color:var(--navy);}
 .review-meta span{display:block;font-size:12px;color:var(--muted);}
-.sample-note{font-size:12px;color:var(--muted);margin-top:14px;}
+.review-summary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin-top:16px;}
+.review-score{font-size:12.5px;font-weight:600;color:var(--navy);line-height:1.5;}
+.review-link{display:inline-flex;align-items:center;min-height:34px;font-size:12.5px;font-weight:700;color:var(--blue-dark);background:var(--blue-soft);padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap;}
+.review-link:hover{background:#DDE8FF;}
 
 /* ---------- Routes ---------- */
 .route-grid{display:grid;gap:12px;}
@@ -1432,10 +1435,10 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
           <div class="stars" aria-label="5점 만점에 5점">
             <svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg>
           </div>
-          <blockquote>“잠실 자택에서 인천공항 T2까지 5인 가족이 캐리어 3개와 골프백까지 싣고 편하게 이동했습니다. 전날 픽업 위치와 짐을 꼼꼼히 확인해 주시고, 약속 시간에 정확히 도착해 주셔서 감사했습니다.”</blockquote>
+          <blockquote>“혼자 이동할 때는 공항버스가 저렴하지만, 3인 이상 가족이나 캐리어가 많다면 인당 교통비 대비 가성비가 훌륭합니다!!! 특히 골프 여행이라면 강력히 추천합니다!”</blockquote>
           <div class="review-meta">
-            <span class="review-avatar" aria-hidden="true">김</span>
-            <div><b>김○연 고객님</b><span>인천공항 T2 샌딩 · 카니발</span></div>
+            <span class="review-avatar" aria-hidden="true">최</span>
+            <div><b>최성욱</b><span>Google 리뷰 · ★★★★★ 5.0</span></div>
           </div>
         </article>
 
@@ -1443,10 +1446,10 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
           <div class="stars" aria-label="5점 만점에 5점">
             <svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg>
           </div>
-          <blockquote>“새벽 5시 인천공항 출발이었는데 전날 저녁에 기사님께서 픽업 시간을 다시 확인해 주셔서 안심하고 나섰습니다. 운전이 부드럽고 조용해서 아이도 편하게 잤어요.”</blockquote>
+          <blockquote>“아이랑 공항갈때 이용했는데 집앞에서 바로타니까 좋았어요! 차량도 깨끗하고 냄새도 안나구요. 멀미심한 아이라 걱정했는데 아이도 너무 편하게 다녀와서 주변에도 추천하고있네요.ㅎㅎ 이제 여행 갈때마다 이용할래요.”</blockquote>
           <div class="review-meta">
-            <span class="review-avatar" aria-hidden="true">박</span>
-            <div><b>박○민 고객님</b><span>인천공항 T1 픽업 · 스타리아</span></div>
+            <span class="review-avatar" aria-hidden="true">노</span>
+            <div><b>노승미</b><span>Google 리뷰 · ★★★★★ 5.0</span></div>
           </div>
         </article>
 
@@ -1454,15 +1457,18 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
           <div class="stars" aria-label="5점 만점에 5점">
             <svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg>
           </div>
-          <blockquote>“골프 모임 12명이 쏠라티로 김포공항까지 이동했습니다. 골프백을 한 번에 실을 수 있어 차를 나누지 않아도 되어 좋았고, 요금도 상담 때 안내받은 그대로였습니다.”</blockquote>
+          <blockquote>“가격도 저렴하고 차량도 넓고 운전도 안전하게 해주셔서 좋았습니다 자주 이용할게요”</blockquote>
           <div class="review-meta">
-            <span class="review-avatar" aria-hidden="true">이</span>
-            <div><b>이○호 고객님</b><span>김포공항 샌딩 · 쏠라티</span></div>
+            <span class="review-avatar" aria-hidden="true">b</span>
+            <div><b>bella</b><span>Google 리뷰 · ★★★★★ 5.0</span></div>
           </div>
         </article>
 
       </div>
-      <p class="sample-note">※ 위 후기는 시안 제작을 위한 예시 후기입니다. 실제 운영 시 실제 이용 후기로 교체해 주세요.</p>
+      <div class="review-summary">
+        <p class="review-score">Google 평점 5.0 (리뷰 10개) · 당근 평점 5.0 (후기 6개)</p>
+        <a class="review-link" href="https://g.page/r/CYV0ayFvhg_pEBM/review" target="_blank" rel="noopener noreferrer">Google 리뷰 쓰기 · 보기</a>
+      </div>
     </div>
   </section>
 
@@ -1590,7 +1596,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     <div class="container">
       <div class="sec-head">
         <h2 id="h-guides">이용 가이드</h2>
-        <p>요금·새벽 이동·차량 적재, 택시 vs 콜밴 비교, 수원·분당·강남 지역별 요금, 일본어·중국어 가이드까지 8편 — 예약 전에 확인하면 좋은 내용을 정리했습니다.</p>
+        <p>요금·새벽 이동·차량 적재, 택시 vs 콜밴 비교, 수원·분당·강남·경기광주 지역별 요금, 일본어·중국어 가이드까지 9편 — 예약 전에 확인하면 좋은 내용을 정리했습니다.</p>
       </div>
       <div class="guide-grid">
         <a class="guide-card" href="https://incheonairportvan.com/guides/incheon-airport-callvan-fares.html">
@@ -1638,6 +1644,15 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
             <span class="guide-more">가이드 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
           </span>
         </a>
+        <a class="guide-card guide-card-wide" href="https://incheonairportvan.com/guides/gyeonggi-gwangju-airport-van.html">
+          <span class="guide-thumb"><img src="incheon-airport-callvan-staria-7seat.jpg" alt="경기광주·태전동·오포·성남·분당·수원 인천공항 콜밴 요금 가이드 — 스타리아 7인승" width="1200" height="675" loading="lazy" decoding="async"></span>
+          <span class="guide-body">
+            <span class="guide-tag">지역별 가이드</span>
+            <h3>경기광주·태전동·오포·성남·수원·용인·하남·위례 인천공항 콜밴 요금과 새벽 픽업 총정리</h3>
+            <span class="guide-desc">경기광주(태전동·오포) 120,000원, 성남·분당·판교·수원·광교·영통·하남·위례·용인(기흥·죽전·수지) 100,000원 정찰제 요금과 김포공항 요금, 차량 3종, 출발 3시간 전 도착 기준 새벽 픽업 팁.</span>
+            <span class="guide-more">가이드 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+          </span>
+        </a>
         <a class="guide-card guide-card-wide" href="https://incheonairportvan.com/guides/incheon-airport-transfer-guide.html">
           <span class="guide-thumb"><img src="incheon-airport-callvan-carnival-7seat.jpg" alt="Incheon Airport Transfer Guide — Donghaeng Callvan Kia Carnival 7-seat private van" width="1200" height="675" loading="lazy" decoding="async"></span>
           <span class="guide-body">
@@ -1667,7 +1682,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
         </a>
       </div>
       <div class="guide-all">
-        <a class="btn btn-soft btn-sm" href="https://incheonairportvan.com/guides/">가이드 전체 8편 보기</a>
+        <a class="btn btn-soft btn-sm" href="https://incheonairportvan.com/guides/">가이드 전체 9편 보기</a>
       </div>
     </div>
   </section>
@@ -2208,7 +2223,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
   "en": {
     "이용 가이드": "Guides",
     "네이버 블로그": "Naver Blog",
-    "요금·새벽 이동·차량 적재, 택시 vs 콜밴 비교, 수원·분당·강남 지역별 요금, 일본어·중국어 가이드까지 8편 — 예약 전에 확인하면 좋은 내용을 정리했습니다.": "Fares, dawn transfers, vehicle capacity, taxi vs call van, regional fares for Suwon, Bundang & Gangnam, and Japanese & Chinese guides — 8 guides to check before you book.",
+    "요금·새벽 이동·차량 적재, 택시 vs 콜밴 비교, 수원·분당·강남·경기광주 지역별 요금, 일본어·중국어 가이드까지 9편 — 예약 전에 확인하면 좋은 내용을 정리했습니다.": "Fares, dawn transfers, vehicle capacity, taxi vs call van, regional fares for Suwon, Bundang, Gangnam & Gyeonggi Gwangju, and Japanese & Chinese guides — 9 guides to check before you book.",
     "요금·예약": "Fares & Booking",
     "새벽·심야": "Dawn & Night",
     "차량·적재": "Vehicles & Luggage",
@@ -2223,8 +2238,11 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "택시 vs 콜밴": "Taxi vs Callvan",
     "인천공항 택시 vs 콜밴, 5인 이상·짐 많은 가족은 뭐가 더 유리할까?": "Incheon Airport taxi vs call van: which is better for 5 or more passengers with lots of luggage?",
     "일반 택시 2대 vs 콜밴 1대 비교, 5·6·7인·캐리어별 추천 차량과 정찰제 요금 예시.": "Two taxis vs one call van, recommended vans for 5–7 passengers and 4–8 suitcases, and fixed fare examples.",
-    "가이드 전체 8편 보기": "View all 8 guides",
+    "가이드 전체 9편 보기": "View all 9 guides",
     "지역별 가이드": "Regional Guide",
+    "경기광주·태전동·오포·성남·분당·수원 인천공항 콜밴 요금 가이드 — 스타리아 7인승": "Gyeonggi Gwangju, Taejeon-dong, Opo, Seongnam, Bundang & Suwon Incheon Airport call van fare guide — Hyundai Staria 7-seat",
+    "경기광주·태전동·오포·성남·수원·용인·하남·위례 인천공항 콜밴 요금과 새벽 픽업 총정리": "Gyeonggi Gwangju, Taejeon-dong, Opo, Seongnam, Suwon, Yongin, Hanam & Wirye — Incheon Airport call van fares & dawn pickup guide",
+    "경기광주(태전동·오포) 120,000원, 성남·분당·판교·수원·광교·영통·하남·위례·용인(기흥·죽전·수지) 100,000원 정찰제 요금과 김포공항 요금, 차량 3종, 출발 3시간 전 도착 기준 새벽 픽업 팁.": "Fixed fares: Gyeonggi Gwangju (Taejeon-dong, Opo) ₩120,000; Seongnam, Bundang, Pangyo, Suwon, Gwanggyo, Yeongtong, Hanam, Wirye & Yongin (Giheung, Jukjeon, Suji) ₩100,000 — plus Gimpo Airport fares, three vans, and dawn pickup tips based on arriving 3 hours before departure.",
     "수원·광교·영통·분당·강남 인천공항 콜밴 요금과 새벽 출발 총정리": "Suwon, Gwanggyo, Yeongtong, Bundang & Gangnam — Incheon Airport call van fares & dawn departures",
     "수원·광교·영통·분당 100,000원, 강남·송파 90,000원 정찰제 요금과 김포공항 요금, 택시 2대 vs 콜밴 1대, 새벽 출발 팁.": "Fixed fares: Suwon, Gwanggyo, Yeongtong & Bundang ₩100,000; Gangnam & Songpa ₩90,000 — plus Gimpo Airport fares, two taxis vs one call van, and dawn departure tips.",
     "수원·광교·분당·강남 인천공항 콜밴 요금 가이드 — 스타리아 7인승": "Suwon, Gwanggyo, Bundang & Gangnam Incheon Airport call van fare guide — Hyundai Staria 7-seat",
@@ -2278,10 +2296,8 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "기사 포함 전용 차량 배차": "Dedicated vehicle with driver",
     "기타 지역": "Other Areas",
     "김": "K",
-    "김○연 고객님": "Ms. Kim",
     "김포공항": "Gimpo Airport",
     "김포공항 ↔ 서울 강남": "Gimpo Airport ↔ Gangnam, Seoul",
-    "김포공항 샌딩 · 쏠라티": "Gimpo Airport drop-off · Solati",
     "내 지역 검색하기": "Search your area",
     "네, 야간·새벽 시간대 운행 상담이 가능합니다. 새벽 출발 항공편은 전날 저녁까지 예약을 접수해 주시면 여유 있게 배차를 확인해 드립니다. 시간대에 따른 요금은 상담 시 미리 안내드립니다.": "Yes, we can arrange late-night and early-morning rides. For early-morning flights, please book by the previous evening so we can confirm the vehicle in good time. Any time-based fare adjustment is explained during consultation.",
     "네. WhatsApp 버튼을 누르면 전화번호 +82-10-2315-6496 채팅방이 바로 열립니다. LINE과 WeChat은 친구 추가에서 전화번호 +82-10-2315-6496을 검색해 주세요. 온라인 예약에서 내용을 입력하면 WhatsApp·이메일로 예약 요약문을 바로 보낼 수 있습니다.": "Yes. Tap the WhatsApp button to open a chat with +82-10-2315-6496 directly. For LINE and WeChat, add us as a friend by searching the phone number +82-10-2315-6496. You can also fill in the online booking form and send the summary via WhatsApp or email.",
@@ -2299,13 +2315,18 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "도착 시간에 맞춘 픽업 · 샌딩": "Pick-up and drop-off timed to your arrival",
     "도착지": "Drop-off",
     "동행콜밴과 함께하신 고객님들의 이야기입니다.": "Stories from customers who traveled with Donghaeng Callvan.",
+    "Google 리뷰 · ★★★★★ 5.0": "Google review · ★★★★★ 5.0",
+    "“혼자 이동할 때는 공항버스가 저렴하지만, 3인 이상 가족이나 캐리어가 많다면 인당 교통비 대비 가성비가 훌륭합니다!!! 특히 골프 여행이라면 강력히 추천합니다!”": "“When traveling alone, the airport bus is cheaper, but for a family of three or more, or when you have a lot of luggage, the value per person is excellent!!! I especially recommend it for a golf trip!”",
+    "“아이랑 공항갈때 이용했는데 집앞에서 바로타니까 좋았어요! 차량도 깨끗하고 냄새도 안나구요. 멀미심한 아이라 걱정했는데 아이도 너무 편하게 다녀와서 주변에도 추천하고있네요.ㅎㅎ 이제 여행 갈때마다 이용할래요.”": "“We used it to go to the airport with our child, and it was great to be picked up right in front of our home! The van was clean and didn't smell at all. I was worried because my child gets carsick easily, but our child traveled so comfortably that I'm recommending it to people around us, haha. From now on I'll use it every time we travel.”",
+    "“가격도 저렴하고 차량도 넓고 운전도 안전하게 해주셔서 좋았습니다 자주 이용할게요”": "“The price was affordable, the van was spacious, and the driver drove safely — it was great. I'll be using this often.”",
+    "Google 평점 5.0 (리뷰 10개) · 당근 평점 5.0 (후기 6개)": "Google rating 5.0 (10 reviews) · Daangn rating 5.0 (6 reviews)",
+    "Google 리뷰 쓰기 · 보기": "Write · View Google reviews",
     "만 12세 이하": "Ages 12 and under",
     "만 13세 이상": "Ages 13 and over",
     "모든 요금은 차량·인원·수하물·구간·시간대를 기준으로 상담 후 확정되는 정찰제입니다. 야간 할증, 다중 정차, 공항 주차비·통행료 등이 발생하는 경우에도 예약 전에 미리 안내드립니다.": "All fares are fixed after consultation based on vehicle, passengers, luggage, route and time of day. Any extras such as night surcharge, multiple stops, airport parking or tolls are explained before booking.",
     "목적지·경유지 일정 조율": "Destination and stopover planning",
     "바로가기": "Quick Links",
     "박": "P",
-    "박○민 고객님": "Mr. Park",
     "반일 · 종일 대절": "Half-day · Full-day Charter",
     "반일·종일 일정에 맞춘 맞춤 견적": "Custom quote for half-day or full-day plans",
     "백업 카카오톡 ID": "Backup KakaoTalk ID",
@@ -2388,7 +2409,6 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "이": "L",
     "이 차량으로 예약하기": "Book This Vehicle",
     "이 코스로 예약": "Book This Route",
-    "이○호 고객님": "Mr. Lee",
     "이메일로 보내기 (lin8105@nate.com)": "Send by Email (lin8105@nate.com)",
     "이용 날짜": "Date",
     "이용 시간": "Time",
@@ -2403,8 +2423,6 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "인천·김포공항 프라이빗 콜밴과 전국 맞춤 이동을 함께합니다. 스타리아 · 카니발 · 쏠라티.": "Incheon & Gimpo Airport private call vans and custom nationwide trips. Staria · Carnival · Solati.",
     "인천·김포공항과 서울·수도권 전 지역을 연결합니다. 편명과 터미널에 맞춰 정시 픽업합니다.": "Connects Incheon and Gimpo Airports with all of Seoul and the capital area. On-time pick-ups matched to your flight and terminal.",
     "인천공항": "Incheon Airport",
-    "인천공항 T1 픽업 · 스타리아": "Incheon Airport T1 pick-up · Staria",
-    "인천공항 T2 샌딩 · 카니발": "Incheon Airport T2 drop-off · Carnival",
     "인천공항 · 김포공항": "Incheon Airport · Gimpo Airport",
     "인천공항 ↔ 서울 강남·잠실": "Incheon Airport ↔ Gangnam · Jamsil, Seoul",
     "인천공항 ↔ 서울 도심(서울역·명동)": "Incheon Airport ↔ Downtown Seoul (Seoul Station · Myeongdong)",
@@ -2476,11 +2494,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "홈페이지 문의": "Online Enquiry",
     "홍대·마포": "Hongdae · Mapo",
     "홈페이지의 '온라인 예약'에서 4단계로 내용을 입력한 뒤 WhatsApp·이메일·카카오톡으로 예약 내용을 보내시거나, 대표전화 010-2315-6496(+82-10-2315-6496)으로 전화 주셔도 됩니다. 접수 후 가능 여부와 확정 요금, 배차 정보를 안내드립니다.": "Fill in the 4 quick steps under 'Book Online', then send the summary via WhatsApp, email or KakaoTalk — or call 010-2315-6496 (+82-10-2315-6496). We'll reply with availability, the final fare and vehicle details.",
-    "“골프 모임 12명이 쏠라티로 김포공항까지 이동했습니다. 골프백을 한 번에 실을 수 있어 차를 나누지 않아도 되어 좋았고, 요금도 상담 때 안내받은 그대로였습니다.”": "“Our group of 12 golfers rode the Solati to Gimpo Airport. Fitting all the golf bags in one van meant we didn't have to split up, and the fare was exactly what we were quoted.”",
-    "“새벽 5시 인천공항 출발이었는데 전날 저녁에 기사님께서 픽업 시간을 다시 확인해 주셔서 안심하고 나섰습니다. 운전이 부드럽고 조용해서 아이도 편하게 잤어요.”": "“We had a 5 a.m. departure from Incheon Airport. The driver called the night before to confirm the pickup time, so we felt at ease. The ride was smooth and quiet, and our child slept comfortably.”",
-    "“잠실 자택에서 인천공항 T2까지 5인 가족이 캐리어 3개와 골프백까지 싣고 편하게 이동했습니다. 전날 픽업 위치와 짐을 꼼꼼히 확인해 주시고, 약속 시간에 정확히 도착해 주셔서 감사했습니다.”": "“Our family of five traveled comfortably from our home in Jamsil to Incheon Airport T2 with three suitcases and golf bags. The driver carefully confirmed the pickup point and luggage the day before and arrived right on time. Thank you!”",
     "※ 예상 소요 시간은 교통 상황과 이용 터미널에 따라 달라질 수 있습니다.": "※ Travel times may vary depending on traffic and the terminal.",
-    "※ 위 후기는 시안 제작을 위한 예시 후기입니다. 실제 운영 시 실제 이용 후기로 교체해 주세요.": "※ The reviews above are sample reviews for this preview. Please replace them with real reviews when you launch.",
     "예약자": "Guest",
     "서비스": "Service",
     "일정": "Schedule",
@@ -2579,7 +2593,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
   "ja": {
     "이용 가이드": "利用ガイド",
     "네이버 블로그": "NAVERブログ",
-    "요금·새벽 이동·차량 적재, 택시 vs 콜밴 비교, 수원·분당·강남 지역별 요금, 일본어·중국어 가이드까지 8편 — 예약 전에 확인하면 좋은 내용을 정리했습니다.": "料金・早朝移動・車両の積載、タクシーとコールバンの比較、水原・盆唐・江南の地域別料金、日本語・中国語ガイドまで全8本 — 予約前に確認しておきたい内容をまとめました。",
+    "요금·새벽 이동·차량 적재, 택시 vs 콜밴 비교, 수원·분당·강남·경기광주 지역별 요금, 일본어·중국어 가이드까지 9편 — 예약 전에 확인하면 좋은 내용을 정리했습니다.": "料金・早朝移動・車両の積載、タクシーとコールバンの比較、水原・盆唐・江南・京畿光州の地域別料金、日本語・中国語ガイドまで全9本 — 予約前に確認しておきたい内容をまとめました。",
     "요금·예약": "料金・予約",
     "새벽·심야": "早朝・深夜",
     "차량·적재": "車両・積載",
@@ -2594,8 +2608,11 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "택시 vs 콜밴": "タクシー vs コールバン",
     "인천공항 택시 vs 콜밴, 5인 이상·짐 많은 가족은 뭐가 더 유리할까?": "仁川空港 タクシー vs コールバン、5名以上・荷物が多い家族はどちらが有利？",
     "일반 택시 2대 vs 콜밴 1대 비교, 5·6·7인·캐리어별 추천 차량과 정찰제 요금 예시.": "一般タクシー2台 vs コールバン1台の比較、5・6・7名・スーツケース別おすすめ車両と定額料金例。",
-    "가이드 전체 8편 보기": "ガイド全8本を見る",
+    "가이드 전체 9편 보기": "ガイド全9本を見る",
     "지역별 가이드": "地域別ガイド",
+    "경기광주·태전동·오포·성남·분당·수원 인천공항 콜밴 요금 가이드 — 스타리아 7인승": "京畿光州・テジョン洞・オポ・城南・盆唐・水原 仁川空港コールバン料金ガイド — スターリア7人乗り",
+    "경기광주·태전동·오포·성남·수원·용인·하남·위례 인천공항 콜밴 요금과 새벽 픽업 총정리": "京畿光州・テジョン洞・オポ・城南・水原・龍仁・河南・慰礼 仁川空港コールバン料金と早朝ピックアップまとめ",
+    "경기광주(태전동·오포) 120,000원, 성남·분당·판교·수원·광교·영통·하남·위례·용인(기흥·죽전·수지) 100,000원 정찰제 요금과 김포공항 요금, 차량 3종, 출발 3시간 전 도착 기준 새벽 픽업 팁.": "京畿光州（テジョン洞・オポ）120,000ウォン、城南・盆唐・板橋・水原・光教・霊通・河南・慰礼・龍仁（器興・竹田・水枝）100,000ウォンの定額料金と金浦空港料金、車両3種、出発3時間前到着基準の早朝ピックアップのコツ。",
     "수원·광교·영통·분당·강남 인천공항 콜밴 요금과 새벽 출발 총정리": "水原・光教・霊通・盆唐・江南 仁川空港コールバン料金と早朝出発まとめ",
     "수원·광교·영통·분당 100,000원, 강남·송파 90,000원 정찰제 요금과 김포공항 요금, 택시 2대 vs 콜밴 1대, 새벽 출발 팁.": "水原・光教・霊通・盆唐 100,000ウォン、江南・松坡 90,000ウォンの定額料金と金浦空港料金、タクシー2台 vs コールバン1台、早朝出発のコツ。",
     "수원·광교·분당·강남 인천공항 콜밴 요금 가이드 — 스타리아 7인승": "水原・光教・盆唐・江南 仁川空港コールバン料金ガイド — スターリア7人乗り",
@@ -2649,10 +2666,8 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "기사 포함 전용 차량 배차": "ドライバー付き専用車手配",
     "기타 지역": "その他の地域",
     "김": "キ",
-    "김○연 고객님": "キム様",
     "김포공항": "金浦空港",
     "김포공항 ↔ 서울 강남": "金浦空港 ↔ ソウル江南",
-    "김포공항 샌딩 · 쏠라티": "金浦空港送り・ソラティ",
     "내 지역 검색하기": "地域を検索",
     "네, 야간·새벽 시간대 운행 상담이 가능합니다. 새벽 출발 항공편은 전날 저녁까지 예약을 접수해 주시면 여유 있게 배차를 확인해 드립니다. 시간대에 따른 요금은 상담 시 미리 안내드립니다.": "はい、深夜・早朝時間帯の運行相談が可能です。早朝出発のフライトは前日の夜までにご予約いただければ、余裕をもって配車を確認します。時間帯による料金はご相談時にご案内します。",
     "네. WhatsApp 버튼을 누르면 전화번호 +82-10-2315-6496 채팅방이 바로 열립니다. LINE과 WeChat은 친구 추가에서 전화번호 +82-10-2315-6496을 검색해 주세요. 온라인 예약에서 내용을 입력하면 WhatsApp·이메일로 예약 요약문을 바로 보낼 수 있습니다.": "はい。WhatsApp ボタンを押すと、電話番号 +82-10-2315-6496 のチャットがすぐに開きます。LINE と WeChat は友だち追加で電話番号 +82-10-2315-6496 を検索してください。オンライン予約で内容を入力すると、WhatsApp・メールで予約内容をそのまま送れます。",
@@ -2670,13 +2685,18 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "도착 시간에 맞춘 픽업 · 샌딩": "到着時間に合わせたピックアップ・送り",
     "도착지": "到着地",
     "동행콜밴과 함께하신 고객님들의 이야기입니다.": "同行コールバンをご利用いただいたお客様の声です。",
+    "Google 리뷰 · ★★★★★ 5.0": "Google レビュー · ★★★★★ 5.0",
+    "“혼자 이동할 때는 공항버스가 저렴하지만, 3인 이상 가족이나 캐리어가 많다면 인당 교통비 대비 가성비가 훌륭합니다!!! 특히 골프 여행이라면 강력히 추천합니다!”": "「一人で移動するなら空港バスの方が安いですが、3人以上の家族やキャリーケースが多い場合は1人あたりの交通費対比でコスパが抜群です!!! 特にゴルフ旅行なら強くおすすめします！」",
+    "“아이랑 공항갈때 이용했는데 집앞에서 바로타니까 좋았어요! 차량도 깨끗하고 냄새도 안나구요. 멀미심한 아이라 걱정했는데 아이도 너무 편하게 다녀와서 주변에도 추천하고있네요.ㅎㅎ 이제 여행 갈때마다 이용할래요.”": "「子どもと一緒に空港へ行くときに利用しましたが、家の前からすぐ乗れるのがよかったです！車もきれいで匂いも気になりませんでした。乗り物酔いがひどい子どもなので心配でしたが、子どももとても快適に往復できたので、周りにもすすめています（笑）。これからは旅行のたびに利用します。」",
+    "“가격도 저렴하고 차량도 넓고 운전도 안전하게 해주셔서 좋았습니다 자주 이용할게요”": "「料金も安く、車も広く、安全運転してくださって良かったです。これからもよく利用します。」",
+    "Google 평점 5.0 (리뷰 10개) · 당근 평점 5.0 (후기 6개)": "Google評価 5.0（レビュー10件）・Daangn評価 5.0（レビュー6件）",
+    "Google 리뷰 쓰기 · 보기": "Googleレビューを書く・見る",
     "만 12세 이하": "12歳以下",
     "만 13세 이상": "13歳以上",
     "모든 요금은 차량·인원·수하물·구간·시간대를 기준으로 상담 후 확정되는 정찰제입니다. 야간 할증, 다중 정차, 공항 주차비·통행료 등이 발생하는 경우에도 예약 전에 미리 안내드립니다.": "すべての料金は、車両・人数・荷物・区間・時間帯をもとにご相談後に確定する定額制です。夜間割増、複数ストップ、空港駐車場代・通行料などが発生する場合も予約前にご案内します。",
     "목적지·경유지 일정 조율": "目的地・経由地の日程調整",
     "바로가기": "クイックリンク",
     "박": "パ",
-    "박○민 고객님": "パク様",
     "반일 · 종일 대절": "半日・終日チャーター",
     "반일·종일 일정에 맞춘 맞춤 견적": "半日・終日に合わせた個別見積り",
     "백업 카카오톡 ID": "予備 KakaoTalk ID",
@@ -2759,7 +2779,6 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "이": "イ",
     "이 차량으로 예약하기": "この車両で予約する",
     "이 코스로 예약": "このコースで予約",
-    "이○호 고객님": "イ様",
     "이메일로 보내기 (lin8105@nate.com)": "メールで送信（lin8105@nate.com）",
     "이용 날짜": "ご利用日",
     "이용 시간": "ご利用時間",
@@ -2774,8 +2793,6 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "인천·김포공항 프라이빗 콜밴과 전국 맞춤 이동을 함께합니다. 스타리아 · 카니발 · 쏠라티.": "仁川・金浦空港のプライベート・コールバンと全国カスタム送迎。スターリア・カーニバル・ソラティ。",
     "인천·김포공항과 서울·수도권 전 지역을 연결합니다. 편명과 터미널에 맞춰 정시 픽업합니다.": "仁川・金浦空港とソウル・首都圏の全域を結びます。便名とターミナルに合わせて定時ピックアップします。",
     "인천공항": "仁川空港",
-    "인천공항 T1 픽업 · 스타리아": "仁川空港 T1 ピックアップ・スターリア",
-    "인천공항 T2 샌딩 · 카니발": "仁川空港 T2 送り・カーニバル",
     "인천공항 · 김포공항": "仁川空港・金浦空港",
     "인천공항 ↔ 서울 강남·잠실": "仁川空港 ↔ ソウル江南・蚕室",
     "인천공항 ↔ 서울 도심(서울역·명동)": "仁川空港 ↔ ソウル都心（ソウル駅・明洞）",
@@ -2847,11 +2864,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "홈페이지 문의": "ホームページから問い合わせ",
     "홍대·마포": "弘大・麻浦",
     "홈페이지의 '온라인 예약'에서 4단계로 내용을 입력한 뒤 WhatsApp·이메일·카카오톡으로 예약 내용을 보내시거나, 대표전화 010-2315-6496(+82-10-2315-6496)으로 전화 주셔도 됩니다. 접수 후 가능 여부와 확정 요금, 배차 정보를 안내드립니다.": "ホームページの「オンライン予約」で4ステップの内容を入力し、WhatsApp・メール・カカオトークで予約内容をお送りいただくか、代表電話 010-2315-6496（+82-10-2315-6496）までお電話ください。受付後、空き状況・確定料金・配車情報をご案内します。",
-    "“골프 모임 12명이 쏠라티로 김포공항까지 이동했습니다. 골프백을 한 번에 실을 수 있어 차를 나누지 않아도 되어 좋았고, 요금도 상담 때 안내받은 그대로였습니다.”": "「ゴルフ仲間12名でソラティに乗って金浦空港まで移動しました。ゴルフバッグを一度に積めて車を分けずに済み、料金も相談時の案内どおりでした。」",
-    "“새벽 5시 인천공항 출발이었는데 전날 저녁에 기사님께서 픽업 시간을 다시 확인해 주셔서 안심하고 나섰습니다. 운전이 부드럽고 조용해서 아이도 편하게 잤어요.”": "「早朝5時の仁川空港出発でしたが、前日の夜にドライバーがピックアップ時間を再確認してくれて安心して出発できました。運転がスムーズで静かで、子どももよく眠れました。」",
-    "“잠실 자택에서 인천공항 T2까지 5인 가족이 캐리어 3개와 골프백까지 싣고 편하게 이동했습니다. 전날 픽업 위치와 짐을 꼼꼼히 확인해 주시고, 약속 시간에 정확히 도착해 주셔서 감사했습니다.”": "「チャムシルの自宅から仁川空港T2まで、家族5人でスーツケース3個とゴルフバッグを積んで快適に移動しました。前日にピックアップ場所と荷物を丁寧に確認してくださり、約束の時間にきっちり到着してくださいました。」",
     "※ 예상 소요 시간은 교통 상황과 이용 터미널에 따라 달라질 수 있습니다.": "※ 所要時間は交通状況やご利用ターミナルにより異なる場合があります。",
-    "※ 위 후기는 시안 제작을 위한 예시 후기입니다. 실제 운영 시 실제 이용 후기로 교체해 주세요.": "※ 上記の口コミはサンプルです。実際の運用時には実際のご利用者の声に差し替えてください。",
     "예약자": "ご予約者",
     "서비스": "サービス",
     "일정": "日程",
@@ -2950,7 +2963,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
   "zh": {
     "이용 가이드": "使用指南",
     "네이버 블로그": "NAVER博客",
-    "요금·새벽 이동·차량 적재, 택시 vs 콜밴 비교, 수원·분당·강남 지역별 요금, 일본어·중국어 가이드까지 8편 — 예약 전에 확인하면 좋은 내용을 정리했습니다.": "价格、凌晨出行、车型装载、出租车与包车比较、水原·盆唐·江南地区价格，以及日语·中文指南，共8篇 — 整理了预约前值得确认的内容。",
+    "요금·새벽 이동·차량 적재, 택시 vs 콜밴 비교, 수원·분당·강남·경기광주 지역별 요금, 일본어·중국어 가이드까지 9편 — 예약 전에 확인하면 좋은 내용을 정리했습니다.": "价格、凌晨出行、车型装载、出租车与包车比较、水原·盆唐·江南·京畿广州地区价格，以及日语·中文指南，共9篇 — 整理了预约前值得确认的内容。",
     "요금·예약": "价格·预约",
     "새벽·심야": "凌晨·深夜",
     "차량·적재": "车型·装载",
@@ -2965,8 +2978,11 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "택시 vs 콜밴": "出租车 vs 包车",
     "인천공항 택시 vs 콜밴, 5인 이상·짐 많은 가족은 뭐가 더 유리할까?": "仁川机场出租车 vs 包车，5人以上·行李多的家庭选哪个更划算？",
     "일반 택시 2대 vs 콜밴 1대 비교, 5·6·7인·캐리어별 추천 차량과 정찰제 요금 예시.": "普通出租车2台 vs 包车1台对比，5·6·7人及行李箱数量推荐车型与固定价格示例。",
-    "가이드 전체 8편 보기": "查看全部8篇指南",
+    "가이드 전체 9편 보기": "查看全部9篇指南",
     "지역별 가이드": "地区指南",
+    "경기광주·태전동·오포·성남·분당·수원 인천공항 콜밴 요금 가이드 — 스타리아 7인승": "京畿光州·台田洞·五浦·城南·盆唐·水原 仁川机场包车费用指南 — 斯塔利亚 7座",
+    "경기광주·태전동·오포·성남·수원·용인·하남·위례 인천공항 콜밴 요금과 새벽 픽업 총정리": "京畿光州·台田洞·五浦·城南·水原·龙仁·河南·慰礼 仁川机场包车费用与凌晨接送总整理",
+    "경기광주(태전동·오포) 120,000원, 성남·분당·판교·수원·광교·영통·하남·위례·용인(기흥·죽전·수지) 100,000원 정찰제 요금과 김포공항 요금, 차량 3종, 출발 3시간 전 도착 기준 새벽 픽업 팁.": "京畿光州（台田洞·五浦）120,000韩元，城南·盆唐·板桥·水原·光教·灵通·河南·慰礼·龙仁（器兴·竹田·水枝）100,000韩元固定价格与金浦机场费用，3种车型，按出发前3小时到达计算的凌晨接送提示。",
     "수원·광교·영통·분당·강남 인천공항 콜밴 요금과 새벽 출발 총정리": "水原·光教·灵通·盆唐·江南 仁川机场包车费用与凌晨出发总整理",
     "수원·광교·영통·분당 100,000원, 강남·송파 90,000원 정찰제 요금과 김포공항 요금, 택시 2대 vs 콜밴 1대, 새벽 출발 팁.": "水原·光教·灵通·盆唐 100,000韩元，江南·松坡 90,000韩元固定价格与金浦机场费用，出租车2台 vs 包车1台，凌晨出发提示。",
     "수원·광교·분당·강남 인천공항 콜밴 요금 가이드 — 스타리아 7인승": "水原·光教·盆唐·江南 仁川机场包车费用指南 — 斯塔利亚 7座",
@@ -3020,10 +3036,8 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "기사 포함 전용 차량 배차": "专车配司机",
     "기타 지역": "其他地区",
     "김": "金",
-    "김○연 고객님": "金女士",
     "김포공항": "金浦机场",
     "김포공항 ↔ 서울 강남": "金浦机场 ↔ 首尔江南",
-    "김포공항 샌딩 · 쏠라티": "金浦机场送机 · 索拉蒂",
     "내 지역 검색하기": "搜索您的地区",
     "네, 야간·새벽 시간대 운행 상담이 가능합니다. 새벽 출발 항공편은 전날 저녁까지 예약을 접수해 주시면 여유 있게 배차를 확인해 드립니다. 시간대에 따른 요금은 상담 시 미리 안내드립니다.": "可以，我们接受深夜及凌晨时段出行咨询。凌晨出发的航班请在前一天晚上之前预约，以便我们提前安排车辆。时段费用会在咨询时告知。",
     "네. WhatsApp 버튼을 누르면 전화번호 +82-10-2315-6496 채팅방이 바로 열립니다. LINE과 WeChat은 친구 추가에서 전화번호 +82-10-2315-6496을 검색해 주세요. 온라인 예약에서 내용을 입력하면 WhatsApp·이메일로 예약 요약문을 바로 보낼 수 있습니다.": "可以。点击 WhatsApp 按钮即可直接打开 +82-10-2315-6496 的聊天窗口。LINE 和 WeChat 请在添加好友中搜索手机号 +82-10-2315-6496。也可以在在线预约中填写内容后，通过 WhatsApp 或邮箱直接发送预约摘要。",
@@ -3041,13 +3055,18 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "도착 시간에 맞춘 픽업 · 샌딩": "按到达时间准时接送",
     "도착지": "目的地",
     "동행콜밴과 함께하신 고객님들의 이야기입니다.": "这是与同行包车同行的客户们的评价。",
+    "Google 리뷰 · ★★★★★ 5.0": "Google 评价 · ★★★★★ 5.0",
+    "“혼자 이동할 때는 공항버스가 저렴하지만, 3인 이상 가족이나 캐리어가 많다면 인당 교통비 대비 가성비가 훌륭합니다!!! 특히 골프 여행이라면 강력히 추천합니다!”": "“一个人出行的话机场巴士更便宜，但如果是3人以上的家庭或行李很多，按人均交通费计算性价比非常高!!! 尤其是打高尔夫旅行的话，强烈推荐！”",
+    "“아이랑 공항갈때 이용했는데 집앞에서 바로타니까 좋았어요! 차량도 깨끗하고 냄새도 안나구요. 멀미심한 아이라 걱정했는데 아이도 너무 편하게 다녀와서 주변에도 추천하고있네요.ㅎㅎ 이제 여행 갈때마다 이용할래요.”": "“带孩子去机场时坐的，能在家门口直接上车太好了！车也很干净，没有异味。孩子晕车严重，本来很担心，结果孩子也坐得非常舒服，我还推荐给了身边的人呢呵呵。以后每次旅行都要用。”",
+    "“가격도 저렴하고 차량도 넓고 운전도 안전하게 해주셔서 좋았습니다 자주 이용할게요”": "“价格便宜，车也很宽敞，司机开车也很安全，非常好。我会经常使用的。”",
+    "Google 평점 5.0 (리뷰 10개) · 당근 평점 5.0 (후기 6개)": "Google评分 5.0（10条评价）· Daangn评分 5.0（6条评价）",
+    "Google 리뷰 쓰기 · 보기": "写 · 看 Google 评价",
     "만 12세 이하": "12周岁及以下",
     "만 13세 이상": "13周岁及以上",
     "모든 요금은 차량·인원·수하물·구간·시간대를 기준으로 상담 후 확정되는 정찰제입니다. 야간 할증, 다중 정차, 공항 주차비·통행료 등이 발생하는 경우에도 예약 전에 미리 안내드립니다.": "所有费用均根据车型、人数、行李、区间和时段协商后确定。如有夜间附加费、多站停靠、机场停车费、通行费等情况，也会在预约前告知。",
     "목적지·경유지 일정 조율": "协调目的地及途经点行程",
     "바로가기": "快速链接",
     "박": "朴",
-    "박○민 고객님": "朴先生",
     "반일 · 종일 대절": "半日 · 全日包车",
     "반일·종일 일정에 맞춘 맞춤 견적": "按半日或全日行程定制报价",
     "백업 카카오톡 ID": "备用 KakaoTalk ID",
@@ -3130,7 +3149,6 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "이": "李",
     "이 차량으로 예약하기": "预订此车型",
     "이 코스로 예약": "预订此路线",
-    "이○호 고객님": "李先生",
     "이메일로 보내기 (lin8105@nate.com)": "通过邮箱发送（lin8105@nate.com）",
     "이용 날짜": "使用日期",
     "이용 시간": "使用时间",
@@ -3145,8 +3163,6 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "인천·김포공항 프라이빗 콜밴과 전국 맞춤 이동을 함께합니다. 스타리아 · 카니발 · 쏠라티.": "仁川·金浦机场私人包车与全国定制行程。斯塔利亚 · 嘉年华 · 索拉蒂。",
     "인천·김포공항과 서울·수도권 전 지역을 연결합니다. 편명과 터미널에 맞춰 정시 픽업합니다.": "连接仁川·金浦机场与首尔及首都圈全境，根据航班号和航站楼准点接机。",
     "인천공항": "仁川机场",
-    "인천공항 T1 픽업 · 스타리아": "仁川机场 T1 接机 · 斯塔利亚",
-    "인천공항 T2 샌딩 · 카니발": "仁川机场 T2 送机 · 嘉年华",
     "인천공항 · 김포공항": "仁川机场 · 金浦机场",
     "인천공항 ↔ 서울 강남·잠실": "仁川机场 ↔ 首尔江南·蚕室",
     "인천공항 ↔ 서울 도심(서울역·명동)": "仁川机场 ↔ 首尔市中心（首尔站·明洞）",
@@ -3218,11 +3234,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "홈페이지 문의": "网站咨询",
     "홍대·마포": "弘大·麻浦",
     "홈페이지의 '온라인 예약'에서 4단계로 내용을 입력한 뒤 WhatsApp·이메일·카카오톡으로 예약 내용을 보내시거나, 대표전화 010-2315-6496(+82-10-2315-6496)으로 전화 주셔도 됩니다. 접수 후 가능 여부와 확정 요금, 배차 정보를 안내드립니다.": "在网站“在线预约”中填写4个步骤，并通过 WhatsApp、邮箱或 KakaoTalk 发送预约内容，或直接致电 010-2315-6496（+82-10-2315-6496）。收到后我们会告知是否可预约、最终价格及车辆安排。",
-    "“골프 모임 12명이 쏠라티로 김포공항까지 이동했습니다. 골프백을 한 번에 실을 수 있어 차를 나누지 않아도 되어 좋았고, 요금도 상담 때 안내받은 그대로였습니다.”": "“我们12人的高尔夫球队乘坐索拉蒂前往金浦机场。所有球包一次就能装下，不用分车，费用也和咨询时说的一致。”",
-    "“새벽 5시 인천공항 출발이었는데 전날 저녁에 기사님께서 픽업 시간을 다시 확인해 주셔서 안심하고 나섰습니다. 운전이 부드럽고 조용해서 아이도 편하게 잤어요.”": "“我们是凌晨5点从仁川机场出发，司机前一天晚上特意再次确认了接送时间，让我们很放心。行车平稳安静，孩子睡得很香。”",
-    "“잠실 자택에서 인천공항 T2까지 5인 가족이 캐리어 3개와 골프백까지 싣고 편하게 이동했습니다. 전날 픽업 위치와 짐을 꼼꼼히 확인해 주시고, 약속 시간에 정확히 도착해 주셔서 감사했습니다.”": "“我们一家5口从蚕室家中前往仁川机场T2，带了3个行李箱和高尔夫球包也坐得很舒适。前一天司机仔细确认了上车地点和行李，并准时到达，非常感谢。”",
     "※ 예상 소요 시간은 교통 상황과 이용 터미널에 따라 달라질 수 있습니다.": "※ 所需时间可能因交通状况及航站楼而有所不同。",
-    "※ 위 후기는 시안 제작을 위한 예시 후기입니다. 실제 운영 시 실제 이용 후기로 교체해 주세요.": "※ 以上评价为示例。正式运营时请替换为真实评价。",
     "예약자": "预订人",
     "서비스": "服务",
     "일정": "时间",
