@@ -4588,41 +4588,66 @@ var I18N_TITLES = {
     return str.length > max ? str.slice(0, max - 1) + '…' : str;
   }
 
+  /* 접수 메일은 기사님이 읽는 배차표라 고객이 고른 언어와 상관없이 한국어로 적는다.
+     (예약 내용 복사·메신저 공유용 buildBookingText는 고객 언어 그대로 둔다.) */
+  function fmtDateKo(s){
+    if(!s) return '-';
+    var p = s.split('-'); if(p.length !== 3) return s;
+    var y = Number(p[0]), m = Number(p[1]), d = Number(p[2]);
+    var dt = new Date(y, m - 1, d);
+    return y + '년 ' + m + '월 ' + d + '일 (' + DAYS[dt.getDay()] + ')';
+  }
+  function fmtTimeKo(s){
+    if(!s) return '-';
+    var p = s.split(':'); if(p.length < 2) return s;
+    var h = Number(p[0]), mi = Number(p[1]);
+    var hh = h % 12 === 0 ? 12 : h % 12;
+    return (h < 12 ? '오전' : '오후') + ' ' + hh + ':' + pad2(mi);
+  }
+
   function buildEmailPayload(){
-    var B = BOOKING[LANG] || BOOKING.ko;
+    var KO = BOOKING.ko;
     var veh = VEHICLES[state.vehicle] || VEHICLES.staria;
     var total = state.adults + state.children;
     var name = els.name.value.trim();
     var phone = els.phone.value.trim();
     var contact = els.contact ? els.contact.value.trim() : '';
-    var dateStr = fmtDate(state.date) || '-';
-    var timeStr = fmtTime(state.time) || '-';
+    var dateStr = fmtDateKo(state.date);
+    var timeStr = fmtTimeKo(state.time);
     var from = els.from.value.trim() || '-';
     var to = els.to.value.trim() || '-';
-    var flight = els.flight.value.trim();
-    var note = els.note.value.trim();
-    var svc = (state.service && SERVICES[state.service]) ? (B.svc[state.service] || SERVICES[state.service].name) : '-';
-    var vehName = fillVars(B.vehicleVal, { name: (B.veh[state.vehicle] || veh.name), seats: veh.seats });
+    var flight = els.flight.value.trim() || '-';
+    var note = els.note.value.trim() || '-';
+    var svc = (state.service && SERVICES[state.service]) ? (KO.svc[state.service] || SERVICES[state.service].name) : '-';
+    var vehShort = KO.veh[state.vehicle] || veh.name;
+    var vehName = fillVars(KO.vehicleVal, { name: vehShort, seats: veh.seats });
+    var peopleStr = '성인 ' + state.adults + '명 · 소아 ' + state.children + '명 (총 ' + total + '명)';
+    var luggageStr = state.luggage + '개 (캐리어 기준)';
+    var rule = '━━━━━━━━━━━━━━━━';
+    /* Web3Forms는 값의 줄바꿈을 메일에서 <br>로 바꿔 보여준다. */
+    var card = [
+      rule,
+      '🗓 일시: ' + dateStr + ' ' + timeStr,
+      '📍 구간: ' + from + ' → ' + to,
+      '✈️ 편명/터미널: ' + flight,
+      '🚐 차량: ' + vehName,
+      '👥 인원: ' + peopleStr,
+      '🧳 수하물: ' + luggageStr,
+      rule,
+      '👤 예약자: ' + (name || '-'),
+      '📞 연락처: ' + (phone || '-'),
+      '💬 메신저/이메일: ' + (contact || '-'),
+      '📝 요청사항: ' + note,
+      rule
+    ].join('\n');
     var payload = {
       'access_key': WEB3FORMS_ACCESS_KEY,
-      'subject': truncateText('[동행콜밴 예약 접수] ' + name + ' · ' + dateStr + ' ' + timeStr + ' · ' + from + ' → ' + to, 120),
-      'from_name': '동행콜밴 홈페이지',
       'botcheck': '',
-      '예약자 성함': name,
-      '연락처': phone,
-      'WhatsApp · 메신저 ID · 이메일': contact || '-',
-      '서비스 유형': svc,
-      '이용 날짜': dateStr,
-      '이용 시간': timeStr,
-      '출발지': from,
-      '도착지': to,
-      '비행 편명 · 터미널': flight || '-',
-      '차량': vehName,
-      '탑승 인원': '성인 ' + state.adults + '명 · 소아 ' + state.children + '명 (총 ' + total + '명)',
-      '수하물': state.luggage + '개 (캐리어 기준)',
-      '추가 요청사항': note || '-',
-      '선택 언어': LANG_NAMES[LANG] + ' (' + (LANG === 'zh' ? 'zh-CN' : LANG) + ')',
-      '접수 경로': '홈페이지 예약 폼 · ' + SITE_URL
+      'from_name': '동행콜밴 예약 접수',
+      'subject': truncateText('[예약] ' + dateStr + ' ' + timeStr + ' · ' + from + '→' + to + ' · ' + name + ' (' + vehShort + ')', 120),
+      '📋 배차 요약': card,
+      '📌 구분': svc,
+      '🌐 선택 언어': LANG_NAMES[LANG] + ' (' + (LANG === 'zh' ? 'zh-CN' : LANG) + ')'
     };
     var replyMatch = contact.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/);
     if(replyMatch) payload['replyto'] = replyMatch[0];
