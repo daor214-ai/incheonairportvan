@@ -1886,7 +1886,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
               <span class="field-label" id="lbl-vehicle">차량 선택 <em>*</em></span>
               <div class="vehicle-pick" role="radiogroup" aria-labelledby="lbl-vehicle" aria-describedby="err-vehicle">
                 <label class="vpick">
-                  <input type="radio" name="vehicle" value="staria">
+                  <input type="radio" name="vehicle" value="staria" checked>
                   <span class="vpick-in">
                     <img class="vpick-art" src="incheon-airport-callvan-staria-7seat.jpg" alt="인천공항 동행콜밴 현대 스타리아 7인승 프라이빗 공항 픽업 · Incheon airport private van Hyundai Staria" width="1200" height="675" loading="lazy" decoding="async">
                     <span class="vpick-info"><b>스타리아</b><small>최대 7인승 · 캐리어 6~8개</small></span>
@@ -1894,7 +1894,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
                   </span>
                 </label>
                 <label class="vpick">
-                  <input type="radio" name="vehicle" value="carnival" checked>
+                  <input type="radio" name="vehicle" value="carnival">
                   <span class="vpick-in">
                     <img class="vpick-art" src="incheon-airport-callvan-carnival-7seat.jpg" alt="인천공항 동행콜밴 기아 카니발 7인승 프라이빗 공항 픽업 · Incheon airport private van Kia Carnival" width="1200" height="675" loading="lazy" decoding="async">
                     <span class="vpick-info"><b>카니발</b><small>최대 7인승 · 캐리어 5~7개</small></span>
@@ -2188,7 +2188,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
 
   var state = {
     step:0, name:'', phone:'', contact:'', service:'', date:'', time:'',
-    from:'', to:'', flight:'', vehicle:'carnival',
+    from:'', to:'', flight:'', vehicle:'staria',
     adults:1, children:0, luggage:2, note:''
   };
 
@@ -3926,7 +3926,7 @@ var I18N_TITLES = {
     } else {
       state.service = '';
     }
-    if(!VEHICLES[state.vehicle]) state.vehicle = 'carnival';
+    if(!VEHICLES[state.vehicle]) state.vehicle = 'staria';
     var veh = form.querySelector('input[name="vehicle"][value="' + state.vehicle + '"]');
     if(veh) veh.checked = true;
     state.adults = clampInt(state.adults, 1, 15, 1);
@@ -4477,7 +4477,7 @@ var I18N_TITLES = {
 };
   function buildBookingText(){
     var B = BOOKING[LANG] || BOOKING.ko;
-    var veh = VEHICLES[state.vehicle] || VEHICLES.carnival;
+    var veh = VEHICLES[state.vehicle] || VEHICLES.staria;
     var total = state.adults + state.children;
     var out = [];
     out.push(B.title);
@@ -4578,7 +4578,7 @@ var I18N_TITLES = {
 
   function buildEmailPayload(){
     var B = BOOKING[LANG] || BOOKING.ko;
-    var veh = VEHICLES[state.vehicle] || VEHICLES.carnival;
+    var veh = VEHICLES[state.vehicle] || VEHICLES.staria;
     var total = state.adults + state.children;
     var name = els.name.value.trim();
     var phone = els.phone.value.trim();
