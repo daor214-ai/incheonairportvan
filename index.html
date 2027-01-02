@@ -2168,8 +2168,8 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
   var WHATSAPP_NUMBER = '821023156496';
   var WHATSAPP_URL = 'https://wa.me/' + WHATSAPP_NUMBER;
   var EMAIL = 'lin8105@nate.com';
-  var FORM_EMAIL = 'lin8105@nate.com';
-  var FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + FORM_EMAIL;
+  var WEB3FORMS_ACCESS_KEY = '7e0a1190-e13f-4fce-8f19-0c600d798b7e';
+  var FORM_ENDPOINT = 'https://api.web3forms.com/submit';
   var SITE_URL = 'https://incheonairportvan.com/';
   var EMAIL_TIMEOUT_MS = 15000;
   var KAKAO_ID = 'lin8105';
@@ -4579,7 +4579,7 @@ var I18N_TITLES = {
       }
     }
   }
-  /* ---------- Email auto-submit (FormSubmit AJAX) ---------- */
+  /* ---------- Email auto-submit (Web3Forms) ---------- */
   var emailPhase = 'idle';
   var emailSeq = 0;
 
@@ -4604,9 +4604,10 @@ var I18N_TITLES = {
     var svc = (state.service && SERVICES[state.service]) ? (B.svc[state.service] || SERVICES[state.service].name) : '-';
     var vehName = fillVars(B.vehicleVal, { name: (B.veh[state.vehicle] || veh.name), seats: veh.seats });
     var payload = {
-      '_subject': truncateText('[동행콜밴 예약 접수] ' + name + ' · ' + dateStr + ' ' + timeStr + ' · ' + from + ' → ' + to, 120),
-      '_template': 'table',
-      '_captcha': 'false',
+      'access_key': WEB3FORMS_ACCESS_KEY,
+      'subject': truncateText('[동행콜밴 예약 접수] ' + name + ' · ' + dateStr + ' ' + timeStr + ' · ' + from + ' → ' + to, 120),
+      'from_name': '동행콜밴 홈페이지',
+      'botcheck': '',
       '예약자 성함': name,
       '연락처': phone,
       'WhatsApp · 메신저 ID · 이메일': contact || '-',
@@ -4624,7 +4625,7 @@ var I18N_TITLES = {
       '접수 경로': '홈페이지 예약 폼 · ' + SITE_URL
     };
     var replyMatch = contact.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/);
-    if(replyMatch) payload['_replyto'] = replyMatch[0];
+    if(replyMatch) payload['replyto'] = replyMatch[0];
     return payload;
   }
 
@@ -4690,8 +4691,8 @@ var I18N_TITLES = {
     }).then(function(result){
       clearTimeout(timer);
       if(seq !== emailSeq) return;
-      /* FormSubmit은 실패해도 HTTP 200으로 답하고 success를 문자열 "false"로 보낸다. */
-      var ok = result.ok && result.data && String(result.data.success) === 'true';
+      /* Web3Forms는 HTTP 200과 함께 JSON success(true/false)로 결과를 알려준다. */
+      var ok = result.ok && result.data && result.data.success === true;
       setEmailPhase(ok ? 'ok' : 'fail', { toast:true });
     }).catch(function(){
       clearTimeout(timer);
